@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daemonmartinportray.github.io/dIScoRDZApReT/sitemap.xml

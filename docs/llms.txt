@@ -1,0 +1,12 @@
+# dIScoRDZApReT
+
+Независимая сборка на основе Flowseal/zapret-discord-youtube для Windows. Проект содержит BAT-стратегии, WinDivert/winws2, Lua-скрипты, списки адресов и service.bat для установки и диагностики.
+
+- Текущий репозиторий: https://github.com/daemonmartinportray/dIScoRDZApReT
+- Фактический Release с архивом: https://github.com/daemonmartinportray/dIScoRDZApReT/releases/tag/zapret-discord-youtube-2.0.0
+- Сайт проекта: https://daemonmartinportray.github.io/dIScoRDZApReT/
+- Полное оригинальное руководство: flowseal-guide.md
+- Основа: https://github.com/Flowseal/zapret-discord-youtube
+- Исходный проект zapret: https://github.com/bol-van/zapret
+
+Перед запуском требуется изучить предупреждения о WinDivert, антивирусах и Secure DNS. Сайт не является официальной страницей Flowseal.
